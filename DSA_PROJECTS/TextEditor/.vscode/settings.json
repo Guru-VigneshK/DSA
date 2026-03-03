@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "file_ops.h": "c",
+        "text_editor.h": "c",
+        "curser_navigations.h": "c"
+    }
+}

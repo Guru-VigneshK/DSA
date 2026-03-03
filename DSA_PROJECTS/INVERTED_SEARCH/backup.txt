@@ -1,0 +1,12 @@
+#0;are;1;f1.txt;1;#
+#0;am;1;f1.txt;1;#
+#1;bro;1;f1.txt;1;#
+#1;bye;1;f2.txt;1;#
+#5;fine.;1;f1.txt;1;#
+#7;hai;1;f1.txt;1;#
+#7;how;1;f1.txt;1;#
+#7;hi;1;f2.txt;3;#
+#7;hello;1;f2.txt;2;#
+#8;i;1;f1.txt;1;#
+#24;you;1;f1.txt;1;#
+#27;!;1;f1.txt;1;#
